@@ -1,8 +1,6 @@
 name: Dependabot Auto-Merge
 
 on:
-  pull_request:
-    types: [opened, synchronize, reopened]
   workflow_dispatch:
 
 # Allow the workflow to read repository contents and write to PRs
